@@ -18,4 +18,4 @@ Conf needs to be like the following:
 - "method" is always needed, possible values are get or post
 - if "method" or "route" are not present, the conf is not valid
 - the rest of the data section, apart "route" and "method" will be used as a form if post method is specified, else it will be ignored
-- "token" is not always needed, if specified it will pass the value of the field in the authorization header field.
+- "token" is optionnal. If specified it will pass the value of the field in the authorization header field.
